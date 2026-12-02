@@ -61,6 +61,22 @@
     }
     .card h3 { font-size: 1.08rem; margin-bottom: 8px; color: #ffffff; }
     .card p, section > p { font-size: 0.95rem; color: #c7c2b8; }
+    .gallery {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+    @media (min-width: 520px) {
+      .gallery { grid-template-columns: 1fr 1fr; }
+    }
+    .gallery img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 12px;
+      border: 1px solid #2a2a2e;
+      object-fit: cover;
+    }
     .award {
       border-left: 3px solid #d4a36a;
       padding-left: 16px;
@@ -87,6 +103,14 @@
     <section>
       <h2>Approche Biomécanique</h2>
       <p>Chaque paire est conçue autour de l'anatomie naturelle du pied, de la tension structurelle et de la durabilité. Nos créations sur mesure sont assemblées de façon 100 % mécanique, sans colle chimique.</p>
+    </section>
+
+    <section>
+      <h2>Galerie · Réalisations de l'Atelier</h2>
+      <div class="gallery">
+        <img src="20250703_183223.jpg" alt="Chaussure artisanale Pavan 39 PPM cousue main à 360°" loading="lazy">
+        <img src="IMG-20241008-WA0040.jpg" alt="Travail artisanal de cordonnerie et couture manuelle Pavan 39 PPM" loading="lazy">
+      </div>
     </section>
 
     <section>
@@ -122,3 +146,4 @@
   </div>
 </body>
 </html>
+
